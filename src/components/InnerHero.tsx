@@ -1,0 +1,1 @@
+export default function InnerHero({title,eyebrow,image}:{title:string,eyebrow:string,image:string}){return <section className="inner-hero" style={{backgroundImage:`url('${image}')`}}><div className="container"><span className="eyebrow" style={{color:"#d2c39d"}}>{eyebrow}</span><h1>{title}</h1></div></section>}
