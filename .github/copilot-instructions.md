@@ -1,4 +1,4 @@
-# Tattvam Health Care project
+# Tattvam Ayurveda project
 
 - Use Next.js App Router, TypeScript and Tailwind CSS.
 - Preserve the premium forest-green, ivory and gold visual system.
