@@ -1,6 +1,6 @@
-# Tattvam Health Care Website
+# Tattvam Ayurveda Website
 
-Premium Next.js demo for Tattvam Health Care, built with the App Router, TypeScript and Tailwind CSS.
+Premium Next.js website for Tattvam Ayurveda, built with the App Router, TypeScript and Tailwind CSS.
 
 ## Local development
 

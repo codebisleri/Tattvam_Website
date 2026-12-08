@@ -38,22 +38,12 @@ export default function Home() {
 			<section className="hero">
 				<div className="container">
 					<div className="hero-copy">
-						<div className="hero-kicker">
-							Ayurveda · Energy · Conscious Living
-						</div>
-						<h1>
-							Where Ancient Wisdom <em>Meets Modern Healing</em>
-						</h1>
-						<p className="hero-sub">
-							Rooted in Ayurveda. Elevated by Science. Guided by Energy.
-						</p>
+						<div className="hero-kicker">Tattvam Ayurveda · Traditional healing</div>
+						<h1><em>Home for Healing</em></h1>
+						<p className="hero-sub">A thoughtful Ayurvedic approach for restoring balance across body, mind and daily life.</p>
 						<div className="hero-actions">
-							<Link className="button button-gold" href="/ayurveda">
-								Explore Our Approach
-							</Link>
-							<Link className="button button-outline" href="/contact">
-								Book a Consultation
-							</Link>
+							<Link className="button button-gold" href="/services">Explore Treatments</Link>
+							<Link className="button button-outline" href="/contact">Book an Appointment</Link>
 						</div>
 					</div>
 				</div>
@@ -80,7 +70,7 @@ export default function Home() {
 						<span className="eyebrow">The Tattvam Philosophy</span>
 						<h2>Care that honours the whole human being</h2>
 						<p>
-							Tattvam Health Care brings together Ayurveda, Panchakarma, Pranic
+							Tattvam Ayurveda brings together Ayurvedic care, Panchakarma, Pranic
 							Healing and conscious lifestyle guidance. Our approach recognises
 							that health is not only the absence of illness, but a harmonious
 							state across body, mind, relationships and purpose.
@@ -123,6 +113,66 @@ export default function Home() {
 								Daily practices and therapies designed to support resilience and
 								lasting wellbeing.
 							</p>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section className="botanical-section section">
+				<div className="container">
+					<div className="botanical-heading">
+						<span className="eyebrow">Rooted in Nature</span>
+						<h2>Ayurveda begins with the living wisdom of plants.</h2>
+					</div>
+					<div className="botanical-grid">
+						<article className="botanical-feature">
+							<Image
+								src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1000&q=88"
+								alt="Traditional Ayurvedic herbs and spices"
+								fill
+								sizes="(max-width:760px) 100vw, 42vw"
+							/>
+							<div>
+								<span>01 · Traditional herbs</span>
+								<h3>A garden of wellbeing</h3>
+							</div>
+						</article>
+						<div className="botanical-list">
+							<article>
+								<Image
+									src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=86"
+									alt="Tulsi-like medicinal green leaves"
+									width={240}
+									height={180}
+								/>
+								<div>
+									<h3>Tulsi</h3>
+									<p>Traditionally valued in everyday Ayurvedic practice.</p>
+								</div>
+							</article>
+							<article>
+								<Image
+									src="https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=700&q=86"
+									alt="Turmeric root and powder"
+									width={240}
+									height={180}
+								/>
+								<div>
+									<h3>Turmeric</h3>
+									<p>A familiar kitchen and traditional wellness ingredient.</p>
+								</div>
+							</article>
+							<article>
+								<Image
+									src="https://images.unsplash.com/photo-1531988042231-d39a9cc12a9a?auto=format&fit=crop&w=700&q=86"
+									alt="Fresh green botanical leaves"
+									width={240}
+									height={180}
+								/>
+								<div>
+									<h3>Neem & Amla</h3>
+									<p>Botanical traditions represented through natural imagery.</p>
+								</div>
+							</article>
 						</div>
 					</div>
 				</div>
@@ -235,7 +285,7 @@ export default function Home() {
 							/>
 							<div className="founder-info">
 								<h3>Dr. Vinushree M.K.S</h3>
-								<div className="role">Founder · Tattvam Health Care</div>
+								<div className="role">Founder · Tattvam Ayurveda</div>
 								<p>
 									Advancing a whole-person approach through Ayurveda, healing
 									practices and conscious wellbeing.
@@ -254,7 +304,7 @@ export default function Home() {
 							/>
 							<div className="founder-info">
 								<h3>Dr. Akshay Kamble</h3>
-								<div className="role">Co-founder · Tattvam Health Care</div>
+								<div className="role">Co-founder · Tattvam Ayurveda</div>
 								<p>
 									Integrating traditional wisdom with modern understanding for
 									thoughtful, personalised care.

@@ -17,11 +17,11 @@ const sans = Manrope({
 
 export const metadata: Metadata = {
   title: {
-    default: "Tattvam Health Care | Heal the World",
-    template: "%s | Tattvam Health Care",
+    default: "Tattvam Ayurveda | Home for Healing",
+    template: "%s | Tattvam Ayurveda",
   },
   description:
-    "A holistic healthcare approach rooted in Ayurveda, Panchakarma, Pranic Healing and conscious living.",
+    "Tattvam Ayurveda offers personalised Ayurvedic consultations, Panchakarma, Pranic Healing and conscious living guidance.",
   icons: { icon: "/favicon.ico" },
 };
 

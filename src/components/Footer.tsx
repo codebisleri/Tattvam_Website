@@ -6,15 +6,22 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer-grid">
         <div>
-          <Link className="brand brand-light" href="/">
+          <Link
+            className="brand brand-light"
+            href="/"
+            aria-label="Tattvam Ayurveda home"
+          >
             <span className="brand-mark">T</span>
             <span>
               <strong>TATTVAM</strong>
-              <small>HEALTH CARE</small>
+              <small>AYURVEDA</small>
             </span>
           </Link>
-          <p>Where ancient wisdom meets modern healing.</p>
-          <div className="motto">Heal the World.</div>
+          <p>
+            Personalised Ayurvedic care, traditional therapies and conscious
+            living guidance.
+          </p>
+          <div className="motto">Home for Healing</div>
         </div>
         <div>
           <h3>Explore</h3>
@@ -27,7 +34,7 @@ export default function Footer() {
           <h3>Care</h3>
           <Link href="/services">Services & Packages</Link>
           <Link href="/founders">Our Founders</Link>
-          <Link href="/contact">Book Consultation</Link>
+          <Link href="/contact">Book Appointment</Link>
         </div>
         <div>
           <h3>Connect</h3>
@@ -44,7 +51,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="container footer-bottom">
-        <span>© 2026 Tattvam Health Care</span>
+        <span>© 2026 Tattvam Ayurveda</span>
         <span>Demo website · Contact details are placeholders</span>
       </div>
     </footer>
